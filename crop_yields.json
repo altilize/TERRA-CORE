@@ -1,0 +1,112 @@
+{
+    "rice": {
+        "yield_ton_per_ha": 5.5,
+        "price_per_ton_usd": 350,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "maize": {
+        "yield_ton_per_ha": 4.8,
+        "price_per_ton_usd": 230,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "chickpea": {
+        "yield_ton_per_ha": 1.2,
+        "price_per_ton_usd": 800,
+        "source": "FAO 2023"
+    },
+    "kidneybeans": {
+        "yield_ton_per_ha": 1.5,
+        "price_per_ton_usd": 900,
+        "source": "FAO 2023"
+    },
+    "pigeonpeas": {
+        "yield_ton_per_ha": 1.0,
+        "price_per_ton_usd": 750,
+        "source": "FAO 2023"
+    },
+    "mothbeans": {
+        "yield_ton_per_ha": 0.8,
+        "price_per_ton_usd": 850,
+        "source": "FAO 2023"
+    },
+    "mungbean": {
+        "yield_ton_per_ha": 1.2,
+        "price_per_ton_usd": 900,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "blackgram": {
+        "yield_ton_per_ha": 1.0,
+        "price_per_ton_usd": 800,
+        "source": "FAO 2023"
+    },
+    "lentil": {
+        "yield_ton_per_ha": 1.3,
+        "price_per_ton_usd": 850,
+        "source": "FAO 2023"
+    },
+    "pomegranate": {
+        "yield_ton_per_ha": 12.0,
+        "price_per_ton_usd": 1200,
+        "source": "FAO 2023"
+    },
+    "banana": {
+        "yield_ton_per_ha": 30.0,
+        "price_per_ton_usd": 280,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "mango": {
+        "yield_ton_per_ha": 8.0,
+        "price_per_ton_usd": 600,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "grapes": {
+        "yield_ton_per_ha": 15.0,
+        "price_per_ton_usd": 1500,
+        "source": "FAO 2023"
+    },
+    "watermelon": {
+        "yield_ton_per_ha": 25.0,
+        "price_per_ton_usd": 200,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "muskmelon": {
+        "yield_ton_per_ha": 18.0,
+        "price_per_ton_usd": 350,
+        "source": "FAO 2023"
+    },
+    "apple": {
+        "yield_ton_per_ha": 20.0,
+        "price_per_ton_usd": 800,
+        "source": "FAO 2023"
+    },
+    "orange": {
+        "yield_ton_per_ha": 15.0,
+        "price_per_ton_usd": 500,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "papaya": {
+        "yield_ton_per_ha": 35.0,
+        "price_per_ton_usd": 250,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "coconut": {
+        "yield_ton_per_ha": 5.0,
+        "price_per_ton_usd": 400,
+        "source": "FAO/BPS Indonesia 2023"
+    },
+    "cotton": {
+        "yield_ton_per_ha": 2.0,
+        "price_per_ton_usd": 1800,
+        "source": "FAO 2023"
+    },
+    "jute": {
+        "yield_ton_per_ha": 2.5,
+        "price_per_ton_usd": 500,
+        "source": "FAO 2023"
+    },
+    "coffee": {
+        "yield_ton_per_ha": 1.0,
+        "price_per_ton_usd": 2500,
+        "source": "FAO/BPS Indonesia 2023"
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "N": {
+        "action_name": "Urea Fertilizer Application",
+        "concentration_pct": 46.0,
+        "price_per_kg": 0.691
+    },
+    "P": {
+        "action_name": "DAP Fertilizer Application",
+        "concentration_pct": 36.0,
+        "price_per_kg": 0.693
+    },
+    "K": {
+        "action_name": "MOP Fertilizer Application",
+        "concentration_pct": 60.0,
+        "price_per_kg": 0.37
+    },
+    "pH": {
+        "action_name": "Dolomite Powder (100 Mesh) Application",
+        "concentration_pct": 100.0,
+        "price_per_kg": 0.2
+    }
+}
