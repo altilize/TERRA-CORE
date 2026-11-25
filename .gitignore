@@ -4,3 +4,13 @@ TERRA_dashboard copy.py
 venvTerraCore/
 report/
 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
